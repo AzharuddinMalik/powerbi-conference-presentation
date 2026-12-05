@@ -20,6 +20,13 @@
     }).format(v);
   };
 
+  function getChartAnimation() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return false;
+    }
+    return { duration: 650, easing: "easeOutQuart" };
+  }
+
   function getThemeColors() {
     const dark = document.documentElement.getAttribute("data-theme") === "dark";
     return {
@@ -85,6 +92,7 @@
           ],
         },
         options: {
+          animation: getChartAnimation(),
           responsive: true,
           maintainAspectRatio: false,
           interaction: { mode: "index", intersect: false },
@@ -138,6 +146,7 @@
         type: "bar",
         data: { labels: years.map(String), datasets },
         options: {
+          animation: getChartAnimation(),
           responsive: true,
           maintainAspectRatio: false,
           interaction: { mode: "index", intersect: false },
@@ -399,7 +408,7 @@
       .map((r) => {
         const negClass = r.Profit < 0 ? "badge badge-risk" : "";
         return `
-          <div class="hierarchy-card">
+          <div class="hierarchy-card is-entering">
             <div class="hierarchy-card-title">${r[cfg.key]}</div>
             <div class="hierarchy-card-meta">
               Sales: ${fmtUSD(r.Sales, true)} · Profit: <span class="${negClass}">${fmtUSD(r.Profit, true)}</span>

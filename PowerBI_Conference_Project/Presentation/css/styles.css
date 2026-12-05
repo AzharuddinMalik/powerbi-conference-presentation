@@ -856,9 +856,51 @@ body {
   html {
     scroll-behavior: auto;
   }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
   [data-aos] {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
   }
+}
+
+/* Smooth Transitions & Motion Illusion */
+@keyframes panelFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.is-entering {
+  animation: panelFadeIn 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.kpi-cell,
+.hierarchy-card,
+.figure-frame {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.hierarchy-card:hover,
+.kpi-cell:hover {
+  transform: translateY(-2px);
+}
+
+.figure-frame:hover {
+  border-color: var(--accent);
+}
+
+.qty-bar-fill {
+  transition: width 550ms cubic-bezier(0.22, 1, 0.36, 1);
 }

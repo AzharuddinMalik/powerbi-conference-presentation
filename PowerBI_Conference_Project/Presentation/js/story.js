@@ -101,6 +101,30 @@
     });
   }
 
+  function replayEnter(el) {
+    if (!el) return;
+    el.classList.remove("is-entering");
+    void el.offsetWidth;
+    el.classList.add("is-entering");
+  }
+
+  function animateCounter(el, target, compact = false, duration = 750) {
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.textContent = fmtCurrency(target, compact);
+      return;
+    }
+    const start = performance.now();
+    const step = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = fmtCurrency(target * eased, compact);
+      if (t < 1) requestAnimationFrame(step);
+      else el.textContent = fmtCurrency(target, compact);
+    };
+    requestAnimationFrame(step);
+  }
+
   function initSteppers() {
     document.querySelectorAll("[data-stepper]").forEach((strip) => {
       const key = strip.getAttribute("data-stepper");
@@ -113,6 +137,7 @@
           pill.classList.add("is-active");
           if (detailEl && STEPPER_COPY[key]?.[idx]) {
             detailEl.innerHTML = STEPPER_COPY[key][idx];
+            replayEnter(detailEl);
           }
         });
       });
@@ -150,7 +175,7 @@
     grid.innerHTML = items
       .map(
         (item) => `
-      <div class="hierarchy-card">
+      <div class="hierarchy-card is-entering">
         <div class="hierarchy-card-title">${item.title}</div>
         <div class="hierarchy-card-meta">${item.meta}</div>
       </div>`
@@ -181,14 +206,14 @@
       const s = data.superstore.kpis;
       const f = data.finance.kpis;
 
-      document.getElementById("kpiSuperstoreSales").textContent = fmtCurrency(s.total_sales, true);
+      animateCounter(document.getElementById("kpiSuperstoreSales"), s.total_sales, true);
       document.getElementById("kpiSuperstoreOrders").textContent =
         `${data.superstore.meta.orders_rows.toLocaleString()} order lines · ${s.total_orders.toLocaleString()} orders`;
-      document.getElementById("kpiSuperstoreProfit").textContent = fmtCurrency(s.total_profit, true);
+      animateCounter(document.getElementById("kpiSuperstoreProfit"), s.total_profit, true);
       document.getElementById("kpiSuperstoreMargin").textContent = `Margin: ${s.profit_margin_pct}%`;
 
-      document.getElementById("kpiFinanceSales").textContent = fmtCurrency(f.total_sales, true);
-      document.getElementById("kpiFinanceProfit").textContent = fmtCurrency(f.total_profit, true);
+      animateCounter(document.getElementById("kpiFinanceSales"), f.total_sales, true);
+      animateCounter(document.getElementById("kpiFinanceProfit"), f.total_profit, true);
       document.getElementById("kpiFinanceMargin").textContent = `Margin: ${f.profit_margin_pct}%`;
 
       const cats = {};
