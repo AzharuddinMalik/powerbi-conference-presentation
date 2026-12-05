@@ -221,15 +221,15 @@
         return `
           <tr>
             <td><strong>${r.sub_category}</strong></td>
-            <td class="num"><span class="sales-cell" style="background:${salesBg}; padding:0.2rem 0.45rem; display:inline-block;">${fmtUSD(r.sales)}</span></td>
-            <td class="num">${profitHtml}</td>
-            <td class="num">
+            <td class="num" data-label="Sales"><span class="sales-cell" style="background:${salesBg}; padding:0.2rem 0.45rem; display:inline-block;">${fmtUSD(r.sales)}</span></td>
+            <td class="num" data-label="Profit">${profitHtml}</td>
+            <td class="num" data-label="Quantity">
               <div class="qty-bar-wrap">
                 <span>${r.quantity.toLocaleString()}</span>
                 <div class="qty-bar-track"><div class="qty-bar-fill" style="width:${qtyPct}%"></div></div>
               </div>
             </td>
-            <td class="num" style="color:${discColor}; font-weight:600;">${r.avg_discount_pct.toFixed(2)}%</td>
+            <td class="num" data-label="Avg Discount" style="color:${discColor}; font-weight:600;">${r.avg_discount_pct.toFixed(2)}%</td>
           </tr>`;
       })
       .join("");
