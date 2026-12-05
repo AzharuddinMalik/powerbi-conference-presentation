@@ -14,6 +14,9 @@
 | **Superstore Totals Reconciliation** | Python assertion vs `sample_-_superstore.xlsx` | `9,994` rows · Sales `$2,297,200.86` · Profit `$286,397.02` · Qty `37,873` | **VERIFIED** |
 | **JavaScript Syntax Check** | `node --check story.js` & `node --check charts.js` | Exit code `0` on both files | **VERIFIED** |
 | **Local HTTP Serving** | `http://localhost:8765/` asset fetch | `200 OK` on `index.html`, `styles.css`, `story.js`, `charts.js`, `project_data.json` | **VERIFIED** |
+| **Live GitHub Pages Site** | `https://azharuddinmalik.github.io/powerbi-conference-presentation/` | `200 OK` on all 7 live endpoints (`index.html`, CSS, JS, JSON, QR SVG/PNG) | **VERIFIED** |
+| **Word Reading Guide (`.docx`)** | `python PowerBI_Conference_Project/scripts/build_docx.py` | Generated `Power_BI_Assignment_Q1_to_Q9_Reading_Guide.docx` (`41,567` bytes) | **VERIFIED** |
+| **Conference QR Code** | `conference_qr.png` & `conference_qr.svg` | Generated & visually inspected | **VERIFIED** |
 | **Automated Chrome DevTools Check** | `browser` subagent | Blocked (`DevToolsActivePort` not found; Chrome remote debugging disabled) | **UNVERIFIED (Automated)** |
 
 ---

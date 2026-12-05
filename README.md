@@ -6,8 +6,11 @@
 ---
 
 ## Quick Links
-- **Interactive Presentation:** [PowerBI_Conference_Project/Presentation/index.html](PowerBI_Conference_Project/Presentation/index.html)
-- **9 Assignment Answers:** [PowerBI_Conference_Project/Assignment/answers_9_questions.md](PowerBI_Conference_Project/Assignment/answers_9_questions.md)
+- **Live Presentation (GitHub Pages):** https://azharuddinmalik.github.io/powerbi-conference-presentation/
+- **Interactive Presentation Source:** [PowerBI_Conference_Project/Presentation/index.html](PowerBI_Conference_Project/Presentation/index.html)
+- **9 Assignment Answers (Markdown):** [PowerBI_Conference_Project/Assignment/answers_9_questions.md](PowerBI_Conference_Project/Assignment/answers_9_questions.md)
+- **9 Assignment Answers (Word Reading Guide):** [PowerBI_Conference_Project/Assignment/Power_BI_Assignment_Q1_to_Q9_Reading_Guide.docx](PowerBI_Conference_Project/Assignment/Power_BI_Assignment_Q1_to_Q9_Reading_Guide.docx)
+- **`.pbix` Build Guide:** [PowerBI_Conference_Project/Assignment/pbix_build_guide.md](PowerBI_Conference_Project/Assignment/pbix_build_guide.md)
 - **3 Presentation Ideas:** [PowerBI_Conference_Project/Presentation_Concepts/top_3_presentation_ideas.md](PowerBI_Conference_Project/Presentation_Concepts/top_3_presentation_ideas.md)
 - **Visual Explainer Evaluation:** [PowerBI_Conference_Project/Research/visual_explainer_evaluation.md](PowerBI_Conference_Project/Research/visual_explainer_evaluation.md)
 - **Validation Report:** [PowerBI_Conference_Project/Quality_Check/validation_report.md](PowerBI_Conference_Project/Quality_Check/validation_report.md)
