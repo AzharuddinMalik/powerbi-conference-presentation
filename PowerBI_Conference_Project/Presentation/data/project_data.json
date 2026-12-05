@@ -1,0 +1,994 @@
+{
+  "finance": {
+    "meta": {
+      "source_file": "Finance dataset.xlsx",
+      "sheet": "Sheet1",
+      "row_count": 700,
+      "column_count": 17,
+      "date_min": "2013-09-01",
+      "date_max": "2014-12-01"
+    },
+    "kpis": {
+      "total_sales": 118726350.26,
+      "total_cogs": 101832648.0,
+      "total_profit": 16893702.26,
+      "total_units_sold": 1125806.0,
+      "total_gross_sales": 127931598.5,
+      "total_discounts": 9205248.24,
+      "profit_margin_pct": 14.23
+    },
+    "by_year": [
+      {
+        "Year": 2013.0,
+        "Sales": 26415255.51,
+        "COGS": 22536791.0,
+        "Profit": 3878464.51,
+        "Units Sold": 264674.0
+      },
+      {
+        "Year": 2014.0,
+        "Sales": 92311094.75,
+        "COGS": 79295857.0,
+        "Profit": 13015237.75,
+        "Units Sold": 861132.0
+      }
+    ],
+    "by_quarter": [
+      {
+        "Quarter": "Qtr 1",
+        "Sales": 19492152.94,
+        "COGS": 16859710.0,
+        "Profit": 2632442.94,
+        "Units Sold": 176370.5
+      },
+      {
+        "Quarter": "Qtr 2",
+        "Sales": 22693879.95,
+        "COGS": 19461501.5,
+        "Profit": 3232378.45,
+        "Units Sold": 233959.5
+      },
+      {
+        "Quarter": "Qtr 3",
+        "Sales": 24850239.87,
+        "COGS": 21348572.5,
+        "Profit": 3501667.37,
+        "Units Sold": 237935.0
+      },
+      {
+        "Quarter": "Qtr 4",
+        "Sales": 51690077.5,
+        "COGS": 44162864.0,
+        "Profit": 7527213.5,
+        "Units Sold": 477541.0
+      }
+    ],
+    "by_month": [
+      {
+        "Month Number": 1.0,
+        "Month Name": "January",
+        "Sales": 6607761.68,
+        "COGS": 5793733.0,
+        "Profit": 814028.68,
+        "Units Sold": 67835.5
+      },
+      {
+        "Month Number": 2.0,
+        "Month Name": "February",
+        "Sales": 7297531.39,
+        "COGS": 6148984.0,
+        "Profit": 1148547.39,
+        "Units Sold": 55115.0
+      },
+      {
+        "Month Number": 3.0,
+        "Month Name": "March",
+        "Sales": 5586859.87,
+        "COGS": 4916993.0,
+        "Profit": 669866.87,
+        "Units Sold": 53420.0
+      },
+      {
+        "Month Number": 4.0,
+        "Month Name": "April",
+        "Sales": 6964775.07,
+        "COGS": 6034790.5,
+        "Profit": 929984.57,
+        "Units Sold": 78886.5
+      },
+      {
+        "Month Number": 5.0,
+        "Month Name": "May",
+        "Sales": 6210211.06,
+        "COGS": 5381571.0,
+        "Profit": 828640.06,
+        "Units Sold": 51771.0
+      },
+      {
+        "Month Number": 6.0,
+        "Month Name": "June",
+        "Sales": 9518893.82,
+        "COGS": 8045140.0,
+        "Profit": 1473753.82,
+        "Units Sold": 103302.0
+      },
+      {
+        "Month Number": 7.0,
+        "Month Name": "July",
+        "Sales": 8102920.18,
+        "COGS": 7179054.5,
+        "Profit": 923865.68,
+        "Units Sold": 69349.0
+      },
+      {
+        "Month Number": 8.0,
+        "Month Name": "August",
+        "Sales": 5864622.42,
+        "COGS": 5073556.0,
+        "Profit": 791066.42,
+        "Units Sold": 60705.0
+      },
+      {
+        "Month Number": 9.0,
+        "Month Name": "September",
+        "Sales": 10882697.27,
+        "COGS": 9095962.0,
+        "Profit": 1786735.27,
+        "Units Sold": 107881.0
+      },
+      {
+        "Month Number": 10.0,
+        "Month Name": "October",
+        "Sales": 21671431.02,
+        "COGS": 18231650.0,
+        "Profit": 3439781.02,
+        "Units Sold": 201104.0
+      },
+      {
+        "Month Number": 11.0,
+        "Month Name": "November",
+        "Sales": 12651417.5,
+        "COGS": 11281315.0,
+        "Profit": 1370102.5,
+        "Units Sold": 121131.0
+      },
+      {
+        "Month Number": 12.0,
+        "Month Name": "December",
+        "Sales": 17367228.98,
+        "COGS": 14649899.0,
+        "Profit": 2717329.98,
+        "Units Sold": 155306.0
+      }
+    ],
+    "by_segment": [
+      {
+        "Segment": "Government",
+        "Sales": 52504260.67,
+        "COGS": 41116087.5,
+        "Profit": 11388173.17,
+        "Units Sold": 470673.5
+      },
+      {
+        "Segment": "Small Business",
+        "Sales": 42427918.5,
+        "COGS": 38284750.0,
+        "Profit": 4143168.5,
+        "Units Sold": 153139.0
+      },
+      {
+        "Segment": "Enterprise",
+        "Sales": 19611694.38,
+        "COGS": 20226240.0,
+        "Profit": -614545.62,
+        "Units Sold": 168552.0
+      },
+      {
+        "Segment": "Midmarket",
+        "Sales": 2381883.08,
+        "COGS": 1721780.0,
+        "Profit": 660103.07,
+        "Units Sold": 172178.0
+      },
+      {
+        "Segment": "Channel Partners",
+        "Sales": 1800593.64,
+        "COGS": 483790.5,
+        "Profit": 1316803.14,
+        "Units Sold": 161263.5
+      }
+    ],
+    "by_country": [
+      {
+        "Country": "United States of America",
+        "Sales": 25029830.16,
+        "COGS": 22034289.5,
+        "Profit": 2995540.67,
+        "Units Sold": 232627.5
+      },
+      {
+        "Country": "Canada",
+        "Sales": 24887654.89,
+        "COGS": 21358426.0,
+        "Profit": 3529228.88,
+        "Units Sold": 247428.5
+      },
+      {
+        "Country": "France",
+        "Sales": 24354172.28,
+        "COGS": 20573151.5,
+        "Profit": 3781020.78,
+        "Units Sold": 240931.0
+      },
+      {
+        "Country": "Germany",
+        "Sales": 23505340.82,
+        "COGS": 19824952.0,
+        "Profit": 3680388.82,
+        "Units Sold": 201494.0
+      },
+      {
+        "Country": "Mexico",
+        "Sales": 20949352.11,
+        "COGS": 18041829.0,
+        "Profit": 2907523.11,
+        "Units Sold": 203325.0
+      }
+    ],
+    "by_product": [
+      {
+        "Product": "Paseo",
+        "Sales": 33011143.95,
+        "COGS": 28213706.0,
+        "Profit": 4797437.95,
+        "Units Sold": 338239.5
+      },
+      {
+        "Product": "VTT",
+        "Sales": 20511921.02,
+        "COGS": 17477313.0,
+        "Profit": 3034608.02,
+        "Units Sold": 168783.0
+      },
+      {
+        "Product": "Velo",
+        "Sales": 18250059.46,
+        "COGS": 15944067.0,
+        "Profit": 2305992.46,
+        "Units Sold": 162424.5
+      },
+      {
+        "Product": "Amarilla",
+        "Sales": 17747116.06,
+        "COGS": 14933012.0,
+        "Profit": 2814104.06,
+        "Units Sold": 155315.0
+      },
+      {
+        "Product": "Montana",
+        "Sales": 15390801.88,
+        "COGS": 13276047.0,
+        "Profit": 2114754.88,
+        "Units Sold": 154198.0
+      },
+      {
+        "Product": "Carretera",
+        "Sales": 13815307.88,
+        "COGS": 11988503.0,
+        "Profit": 1826804.89,
+        "Units Sold": 146846.0
+      }
+    ],
+    "by_discount_band": [
+      {
+        "Discount Band": "Medium",
+        "Sales": 38780430.84,
+        "COGS": 33200908.0,
+        "Profit": 5579522.83,
+        "Units Sold": 379698.5
+      },
+      {
+        "Discount Band": "High",
+        "Sales": 37372486.73,
+        "COGS": 33983620.0,
+        "Profit": 3388866.73,
+        "Units Sold": 398085.5
+      },
+      {
+        "Discount Band": "Low",
+        "Sales": 34629778.7,
+        "COGS": 28440921.0,
+        "Profit": 6188857.7,
+        "Units Sold": 261858.5
+      },
+      {
+        "Discount Band": "None",
+        "Sales": 7943654.0,
+        "COGS": 6207199.0,
+        "Profit": 1736455.0,
+        "Units Sold": 86163.5
+      }
+    ]
+  },
+  "superstore": {
+    "meta": {
+      "source_file": "sample_-_superstore.xlsx",
+      "orders_rows": 9994,
+      "returns_rows": 296,
+      "people_rows": 4,
+      "date_min": "2014-01-03",
+      "date_max": "2017-12-30"
+    },
+    "kpis": {
+      "total_sales": 2297200.86,
+      "total_profit": 286397.02,
+      "total_quantity": 37873,
+      "total_orders": 5009,
+      "total_customers": 793,
+      "profit_margin_pct": 12.47
+    },
+    "yearly": [
+      {
+        "year": 2014,
+        "sales": 484247.5,
+        "profit": 49543.97,
+        "quantity": 7581,
+        "prev_year_sales": null,
+        "yoy_growth_pct": null
+      },
+      {
+        "year": 2015,
+        "sales": 470532.51,
+        "profit": 61618.6,
+        "quantity": 7979,
+        "prev_year_sales": 484247.5,
+        "yoy_growth_pct": -2.83
+      },
+      {
+        "year": 2016,
+        "sales": 609205.6,
+        "profit": 81795.17,
+        "quantity": 9837,
+        "prev_year_sales": 470532.51,
+        "yoy_growth_pct": 29.47
+      },
+      {
+        "year": 2017,
+        "sales": 733215.26,
+        "profit": 93439.27,
+        "quantity": 12476,
+        "prev_year_sales": 609205.6,
+        "yoy_growth_pct": 20.36
+      }
+    ],
+    "category_yearly": [
+      {
+        "Order Year": 2014.0,
+        "Category": "Furniture",
+        "Sales": 157192.85,
+        "Profit": 5457.73,
+        "Quantity": 1623.0
+      },
+      {
+        "Order Year": 2014.0,
+        "Category": "Office Supplies",
+        "Sales": 151776.41,
+        "Profit": 22593.42,
+        "Quantity": 4569.0
+      },
+      {
+        "Order Year": 2014.0,
+        "Category": "Technology",
+        "Sales": 175278.23,
+        "Profit": 21492.83,
+        "Quantity": 1389.0
+      },
+      {
+        "Order Year": 2015.0,
+        "Category": "Furniture",
+        "Sales": 170518.24,
+        "Profit": 3015.2,
+        "Quantity": 1775.0
+      },
+      {
+        "Order Year": 2015.0,
+        "Category": "Office Supplies",
+        "Sales": 137233.46,
+        "Profit": 25099.53,
+        "Quantity": 4715.0
+      },
+      {
+        "Order Year": 2015.0,
+        "Category": "Technology",
+        "Sales": 162780.81,
+        "Profit": 33503.87,
+        "Quantity": 1489.0
+      },
+      {
+        "Order Year": 2016.0,
+        "Category": "Furniture",
+        "Sales": 198901.44,
+        "Profit": 6959.95,
+        "Quantity": 2193.0
+      },
+      {
+        "Order Year": 2016.0,
+        "Category": "Office Supplies",
+        "Sales": 183939.98,
+        "Profit": 35061.23,
+        "Quantity": 5946.0
+      },
+      {
+        "Order Year": 2016.0,
+        "Category": "Technology",
+        "Sales": 226364.18,
+        "Profit": 39773.99,
+        "Quantity": 1698.0
+      },
+      {
+        "Order Year": 2017.0,
+        "Category": "Furniture",
+        "Sales": 215387.27,
+        "Profit": 3018.39,
+        "Quantity": 2437.0
+      },
+      {
+        "Order Year": 2017.0,
+        "Category": "Office Supplies",
+        "Sales": 246097.18,
+        "Profit": 39736.62,
+        "Quantity": 7676.0
+      },
+      {
+        "Order Year": 2017.0,
+        "Category": "Technology",
+        "Sales": 271730.81,
+        "Profit": 50684.26,
+        "Quantity": 2363.0
+      }
+    ],
+    "category_totals": [
+      {
+        "Category": "Technology",
+        "Sales": 836154.03,
+        "Profit": 145454.95,
+        "Quantity": 6939.0
+      },
+      {
+        "Category": "Furniture",
+        "Sales": 741999.8,
+        "Profit": 18451.27,
+        "Quantity": 8028.0
+      },
+      {
+        "Category": "Office Supplies",
+        "Sales": 719047.03,
+        "Profit": 122490.8,
+        "Quantity": 22906.0
+      }
+    ],
+    "hierarchy_counts": {
+      "countries": 1,
+      "regions": 4,
+      "states": 49,
+      "cities": 531,
+      "postal_codes": 631
+    },
+    "by_region": [
+      {
+        "Region": "West",
+        "Sales": 725457.82,
+        "Profit": 108418.45,
+        "Quantity": 12266.0
+      },
+      {
+        "Region": "East",
+        "Sales": 678781.24,
+        "Profit": 91522.78,
+        "Quantity": 10618.0
+      },
+      {
+        "Region": "South",
+        "Sales": 391721.91,
+        "Profit": 46749.43,
+        "Quantity": 6209.0
+      },
+      {
+        "Region": "Central",
+        "Sales": 501239.89,
+        "Profit": 39706.36,
+        "Quantity": 8780.0
+      }
+    ],
+    "top10_states": [
+      {
+        "Region": "West",
+        "State": "California",
+        "Sales": 457687.63,
+        "Profit": 76381.39,
+        "Quantity": 7667.0
+      },
+      {
+        "Region": "East",
+        "State": "New York",
+        "Sales": 310876.27,
+        "Profit": 74038.55,
+        "Quantity": 4224.0
+      },
+      {
+        "Region": "Central",
+        "State": "Texas",
+        "Sales": 170188.05,
+        "Profit": -25729.36,
+        "Quantity": 3724.0
+      },
+      {
+        "Region": "West",
+        "State": "Washington",
+        "Sales": 138641.27,
+        "Profit": 33402.65,
+        "Quantity": 1883.0
+      },
+      {
+        "Region": "East",
+        "State": "Pennsylvania",
+        "Sales": 116511.91,
+        "Profit": -15559.96,
+        "Quantity": 2153.0
+      },
+      {
+        "Region": "South",
+        "State": "Florida",
+        "Sales": 89473.71,
+        "Profit": -3399.3,
+        "Quantity": 1379.0
+      },
+      {
+        "Region": "Central",
+        "State": "Illinois",
+        "Sales": 80166.1,
+        "Profit": -12607.89,
+        "Quantity": 1845.0
+      },
+      {
+        "Region": "East",
+        "State": "Ohio",
+        "Sales": 78258.14,
+        "Profit": -16971.38,
+        "Quantity": 1759.0
+      },
+      {
+        "Region": "Central",
+        "State": "Michigan",
+        "Sales": 76269.61,
+        "Profit": 24463.19,
+        "Quantity": 946.0
+      },
+      {
+        "Region": "South",
+        "State": "Virginia",
+        "Sales": 70636.72,
+        "Profit": 18597.95,
+        "Quantity": 893.0
+      }
+    ],
+    "top10_cities": [
+      {
+        "Region": "East",
+        "State": "New York",
+        "City": "New York City",
+        "Sales": 256368.16,
+        "Profit": 62036.98,
+        "Quantity": 3417.0
+      },
+      {
+        "Region": "West",
+        "State": "California",
+        "City": "Los Angeles",
+        "Sales": 175851.34,
+        "Profit": 30440.76,
+        "Quantity": 2879.0
+      },
+      {
+        "Region": "West",
+        "State": "Washington",
+        "City": "Seattle",
+        "Sales": 119540.74,
+        "Profit": 29156.1,
+        "Quantity": 1590.0
+      },
+      {
+        "Region": "West",
+        "State": "California",
+        "City": "San Francisco",
+        "Sales": 112669.09,
+        "Profit": 17507.39,
+        "Quantity": 1935.0
+      },
+      {
+        "Region": "East",
+        "State": "Pennsylvania",
+        "City": "Philadelphia",
+        "Sales": 109077.01,
+        "Profit": -13837.77,
+        "Quantity": 1981.0
+      },
+      {
+        "Region": "Central",
+        "State": "Texas",
+        "City": "Houston",
+        "Sales": 64504.76,
+        "Profit": -10153.55,
+        "Quantity": 1466.0
+      },
+      {
+        "Region": "Central",
+        "State": "Illinois",
+        "City": "Chicago",
+        "Sales": 48539.54,
+        "Profit": -6654.57,
+        "Quantity": 1132.0
+      },
+      {
+        "Region": "West",
+        "State": "California",
+        "City": "San Diego",
+        "Sales": 47521.03,
+        "Profit": 6377.2,
+        "Quantity": 670.0
+      },
+      {
+        "Region": "Central",
+        "State": "Michigan",
+        "City": "Detroit",
+        "Sales": 42446.94,
+        "Profit": 13181.79,
+        "Quantity": 441.0
+      },
+      {
+        "Region": "South",
+        "State": "Florida",
+        "City": "Jacksonville",
+        "Sales": 39133.33,
+        "Profit": -2445.66,
+        "Quantity": 248.0
+      }
+    ],
+    "west_drillthrough": {
+      "total_sales": 725457.82,
+      "total_profit": 108418.45,
+      "total_quantity": 12266,
+      "by_state": [
+        {
+          "State": "California",
+          "Sales": 457687.63,
+          "Profit": 76381.39,
+          "Quantity": 7667.0
+        },
+        {
+          "State": "Washington",
+          "Sales": 138641.27,
+          "Profit": 33402.65,
+          "Quantity": 1883.0
+        },
+        {
+          "State": "Nevada",
+          "Sales": 16729.1,
+          "Profit": 3316.77,
+          "Quantity": 168.0
+        },
+        {
+          "State": "Utah",
+          "Sales": 11220.06,
+          "Profit": 2546.53,
+          "Quantity": 219.0
+        },
+        {
+          "State": "Montana",
+          "Sales": 5589.35,
+          "Profit": 1833.33,
+          "Quantity": 56.0
+        },
+        {
+          "State": "New Mexico",
+          "Sales": 4783.52,
+          "Profit": 1157.12,
+          "Quantity": 151.0
+        },
+        {
+          "State": "Idaho",
+          "Sales": 4382.49,
+          "Profit": 826.72,
+          "Quantity": 64.0
+        },
+        {
+          "State": "Wyoming",
+          "Sales": 1603.14,
+          "Profit": 100.2,
+          "Quantity": 4.0
+        },
+        {
+          "State": "Oregon",
+          "Sales": 17431.15,
+          "Profit": -1190.47,
+          "Quantity": 499.0
+        },
+        {
+          "State": "Arizona",
+          "Sales": 35282.0,
+          "Profit": -3427.92,
+          "Quantity": 862.0
+        },
+        {
+          "State": "Colorado",
+          "Sales": 32108.12,
+          "Profit": -6527.86,
+          "Quantity": 693.0
+        }
+      ],
+      "by_category": [
+        {
+          "Category": "Office Supplies",
+          "Sales": 220853.25,
+          "Profit": 52609.85,
+          "Quantity": 7235.0
+        },
+        {
+          "Category": "Technology",
+          "Sales": 251991.83,
+          "Profit": 44303.65,
+          "Quantity": 2335.0
+        },
+        {
+          "Category": "Furniture",
+          "Sales": 252612.74,
+          "Profit": 11504.95,
+          "Quantity": 2696.0
+        }
+      ],
+      "by_sub_category": [
+        {
+          "Sub-Category": "Copiers",
+          "Sales": 49749.24,
+          "Profit": 19327.24,
+          "Quantity": 88.0
+        },
+        {
+          "Sub-Category": "Accessories",
+          "Sales": 61114.12,
+          "Profit": 16484.6,
+          "Quantity": 1032.0
+        },
+        {
+          "Sub-Category": "Binders",
+          "Sales": 55961.11,
+          "Profit": 16096.8,
+          "Quantity": 1868.0
+        },
+        {
+          "Sub-Category": "Paper",
+          "Sales": 26663.72,
+          "Profit": 12119.24,
+          "Quantity": 1702.0
+        },
+        {
+          "Sub-Category": "Phones",
+          "Sales": 98684.35,
+          "Profit": 9110.74,
+          "Quantity": 1068.0
+        },
+        {
+          "Sub-Category": "Storage",
+          "Sales": 70532.85,
+          "Profit": 8645.32,
+          "Quantity": 1039.0
+        },
+        {
+          "Sub-Category": "Appliances",
+          "Sales": 30236.34,
+          "Profit": 8261.27,
+          "Quantity": 492.0
+        },
+        {
+          "Sub-Category": "Furnishings",
+          "Sales": 30072.73,
+          "Profit": 7641.27,
+          "Quantity": 1175.0
+        },
+        {
+          "Sub-Category": "Chairs",
+          "Sales": 101781.33,
+          "Profit": 4027.58,
+          "Quantity": 734.0
+        },
+        {
+          "Sub-Category": "Art",
+          "Sales": 9212.07,
+          "Profit": 2374.1,
+          "Quantity": 926.0
+        },
+        {
+          "Sub-Category": "Labels",
+          "Sales": 5078.73,
+          "Profit": 2303.12,
+          "Quantity": 480.0
+        },
+        {
+          "Sub-Category": "Envelopes",
+          "Sales": 4118.1,
+          "Profit": 1908.76,
+          "Quantity": 227.0
+        },
+        {
+          "Sub-Category": "Tables",
+          "Sales": 84754.56,
+          "Profit": 1482.61,
+          "Quantity": 481.0
+        },
+        {
+          "Sub-Category": "Supplies",
+          "Sales": 18127.12,
+          "Profit": 626.05,
+          "Quantity": 238.0
+        },
+        {
+          "Sub-Category": "Fasteners",
+          "Sales": 923.22,
+          "Profit": 275.19,
+          "Quantity": 263.0
+        },
+        {
+          "Sub-Category": "Machines",
+          "Sales": 42444.12,
+          "Profit": -618.93,
+          "Quantity": 147.0
+        },
+        {
+          "Sub-Category": "Bookcases",
+          "Sales": 36004.12,
+          "Profit": -1646.51,
+          "Quantity": 306.0
+        }
+      ]
+    },
+    "sub_category_table": [
+      {
+        "sub_category": "Phones",
+        "sales": 330007.05,
+        "profit": 44515.73,
+        "quantity": 3289,
+        "avg_discount_pct": 15.46
+      },
+      {
+        "sub_category": "Chairs",
+        "sales": 328449.1,
+        "profit": 26590.17,
+        "quantity": 2356,
+        "avg_discount_pct": 17.02
+      },
+      {
+        "sub_category": "Storage",
+        "sales": 223843.61,
+        "profit": 21278.83,
+        "quantity": 3158,
+        "avg_discount_pct": 7.47
+      },
+      {
+        "sub_category": "Tables",
+        "sales": 206965.53,
+        "profit": -17725.48,
+        "quantity": 1241,
+        "avg_discount_pct": 26.13
+      },
+      {
+        "sub_category": "Binders",
+        "sales": 203412.73,
+        "profit": 30221.76,
+        "quantity": 5974,
+        "avg_discount_pct": 37.23
+      },
+      {
+        "sub_category": "Machines",
+        "sales": 189238.63,
+        "profit": 3384.76,
+        "quantity": 440,
+        "avg_discount_pct": 30.61
+      },
+      {
+        "sub_category": "Accessories",
+        "sales": 167380.32,
+        "profit": 41936.64,
+        "quantity": 2976,
+        "avg_discount_pct": 7.85
+      },
+      {
+        "sub_category": "Copiers",
+        "sales": 149528.03,
+        "profit": 55617.82,
+        "quantity": 234,
+        "avg_discount_pct": 16.18
+      },
+      {
+        "sub_category": "Bookcases",
+        "sales": 114880.0,
+        "profit": -3472.56,
+        "quantity": 868,
+        "avg_discount_pct": 21.11
+      },
+      {
+        "sub_category": "Appliances",
+        "sales": 107532.16,
+        "profit": 18138.01,
+        "quantity": 1729,
+        "avg_discount_pct": 16.65
+      },
+      {
+        "sub_category": "Furnishings",
+        "sales": 91705.16,
+        "profit": 13059.14,
+        "quantity": 3563,
+        "avg_discount_pct": 13.83
+      },
+      {
+        "sub_category": "Paper",
+        "sales": 78479.21,
+        "profit": 34053.57,
+        "quantity": 5178,
+        "avg_discount_pct": 7.49
+      },
+      {
+        "sub_category": "Supplies",
+        "sales": 46673.54,
+        "profit": -1189.1,
+        "quantity": 647,
+        "avg_discount_pct": 7.68
+      },
+      {
+        "sub_category": "Art",
+        "sales": 27118.79,
+        "profit": 6527.79,
+        "quantity": 3000,
+        "avg_discount_pct": 7.49
+      },
+      {
+        "sub_category": "Envelopes",
+        "sales": 16476.4,
+        "profit": 6964.18,
+        "quantity": 906,
+        "avg_discount_pct": 8.03
+      },
+      {
+        "sub_category": "Labels",
+        "sales": 12486.31,
+        "profit": 5546.25,
+        "quantity": 1400,
+        "avg_discount_pct": 6.87
+      },
+      {
+        "sub_category": "Fasteners",
+        "sales": 3024.28,
+        "profit": 949.52,
+        "quantity": 914,
+        "avg_discount_pct": 8.2
+      }
+    ],
+    "people": [
+      {
+        "Person": "Anna Andreadi",
+        "Region": "West"
+      },
+      {
+        "Person": "Chuck Magee",
+        "Region": "East"
+      },
+      {
+        "Person": "Kelly Williams",
+        "Region": "Central"
+      },
+      {
+        "Person": "Cassandra Brandow",
+        "Region": "South"
+      }
+    ]
+  }
+}

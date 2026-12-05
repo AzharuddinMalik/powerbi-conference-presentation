@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power BI Data Story — Eram Khan Conference Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="12" width="4" height="9" rx="1"></rect>
+          <rect x="10" y="7" width="4" height="14" rx="1"></rect>
+          <rect x="17" y="3" width="4" height="18" rx="1"></rect>
+        </svg>
+        <span>Power BI Data Story</span>
+      </a>
+      <nav class="chapter-nav" aria-label="Story chapters">
+        <a href="#problem">01 Problem</a>
+        <a href="#architecture">02 Architecture</a>
+        <a href="#growth">03 Growth</a>
+        <a href="#margin">04 Margin</a>
+        <a href="#geography">05 Geography</a>
+        <a href="#timelapse">06 Time Story</a>
+        <a href="#action">07 Action</a>
+      </nav>
+      <div class="figure-actions">
+        <span id="chapterCounter" class="chapter-counter tabular" aria-live="polite">01 / 07</span>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">Dark mode</button>
+      </div>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div id="progressFill" class="progress-fill"></div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero" data-aos="fade-up">
+      <p class="eyebrow">Conference Data Story · Eram Khan</p>
+      <h1>High sales hide silent margin leaks.</h1>
+      <p class="hero-lead">
+        Across two business datasets—10,694 combined records—revenue looks healthy on the surface.
+        Visualizing the numbers in Power BI reveals where profit actually grows, and where discounts quietly erase it.
+      </p>
+      <div class="meta-strip">
+        <span>Superstore: 9,994 orders (2014–2017)</span>
+        <span>Finance: 700 records (2013–2014)</span>
+        <span>9 Assignment Questions Covered</span>
+      </div>
+
+      <div class="kpi-strip tabular" aria-label="Headline key performance indicators">
+        <div class="kpi-cell">
+          <div class="kpi-label">Superstore Sales</div>
+          <div class="kpi-value" id="kpiSuperstoreSales">—</div>
+          <div class="kpi-sub" id="kpiSuperstoreOrders">9,994 order lines</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Superstore Profit</div>
+          <div class="kpi-value" id="kpiSuperstoreProfit">—</div>
+          <div class="kpi-sub" id="kpiSuperstoreMargin">Margin: —</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Finance Sales</div>
+          <div class="kpi-value" id="kpiFinanceSales">—</div>
+          <div class="kpi-sub">700 segment records</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Finance Profit</div>
+          <div class="kpi-value" id="kpiFinanceProfit">—</div>
+          <div class="kpi-sub" id="kpiFinanceMargin">Margin: —</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: PROBLEM -->
+    <section id="problem" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">01 · The Problem (Q1)</div>
+        <div>
+          <h2 class="chapter-title">Raw spreadsheets hide the story; Power BI connects data to decisions.</h2>
+          <p class="chapter-summary">
+            Power BI turns static Excel files into a connected workflow: analysts model data in Desktop,
+            teams explore live dashboards in the Cloud Service, and leaders track alerts on Mobile.
+          </p>
+        </div>
+      </div>
+
+      <figure class="figure-frame">
+        <div class="figure-head">
+          <h3 class="figure-title">Fig 1. Power BI Platform Workflow (Q1)</h3>
+          <div class="figure-actions">
+            <button class="ctrl-btn" type="button" data-mermaid-toggle="mermaid-q1">Switch Layout (LR / TD)</button>
+            <span class="badge badge-accent">5 Platforms</span>
+          </div>
+        </div>
+        <div class="mermaid-wrap">
+          <div id="mermaid-q1" class="mermaid-target" aria-label="Power BI Platform Workflow Diagram"></div>
+        </div>
+        <div class="step-strip" data-stepper="q1">
+          <button class="step-pill is-active" type="button" data-step="0">1. Desktop</button>
+          <button class="step-pill" type="button" data-step="1">2. Service (Cloud)</button>
+          <button class="step-pill" type="button" data-step="2">3. Mobile</button>
+          <button class="step-pill" type="button" data-step="3">4. Report Server</button>
+          <button class="step-pill" type="button" data-step="4">5. Embedded</button>
+        </div>
+        <div id="stepper-detail-q1" class="step-detail">
+          <strong>Power BI Desktop:</strong> Free Windows authoring tool to import Excel/Web data, clean it in Power Query, write DAX formulas, and build visuals.
+        </div>
+        <figcaption class="figure-caption">
+          Each Power BI platform serves a distinct role—from building the model in Desktop to sharing governed insights across web, mobile, and on-premises servers.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 2: DATA ARCHITECTURE -->
+    <section id="architecture" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">02 · Data Modeling (Q3)</div>
+        <div>
+          <h2 class="chapter-title">Stack yearly tables into one Master Table and disable staging loads.</h2>
+          <p class="chapter-summary">
+            For multi-year web imports like Box Office Mojo (2021–2023), Power Query appends all years into a single clean table
+            and unchecks "Enable load" on staging queries so the report stays fast.
+          </p>
+        </div>
+      </div>
+
+      <figure class="figure-frame">
+        <div class="figure-head">
+          <h3 class="figure-title">Fig 2. Power Query Append &amp; Master Table Pattern (Q3)</h3>
+          <div class="figure-actions">
+            <button class="ctrl-btn" type="button" data-mermaid-toggle="mermaid-q3">Switch Layout (LR / TD)</button>
+            <span class="badge badge-ok">Best Practice</span>
+          </div>
+        </div>
+        <div class="mermaid-wrap">
+          <div id="mermaid-q3" class="mermaid-target" aria-label="Power Query Append and Master Table Diagram"></div>
+        </div>
+        <div class="step-strip" data-stepper="q3">
+          <button class="step-pill is-active" type="button" data-step="0">1. Web Import</button>
+          <button class="step-pill" type="button" data-step="1">2. Append Queries</button>
+          <button class="step-pill" type="button" data-step="2">3. Disable Staging Load</button>
+          <button class="step-pill" type="button" data-step="3">4. Load Master Only</button>
+        </div>
+        <div id="stepper-detail-q3" class="step-detail">
+          <strong>Web Import:</strong> Connect to Box Office Mojo (2021, 2022, 2023) via Get Data → Web and add a Year column to each query.
+        </div>
+        <figcaption class="figure-caption">
+          Note: External Box Office Mojo web pages are not bundled locally; this diagram shows the exact Power Query M pipeline applied in Power BI Desktop.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 3: GROWTH -->
+    <section id="growth" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">03 · Growth Story (Q2 &amp; Q4)</div>
+        <div>
+          <h2 class="chapter-title">After a 2.8% dip in 2015, Superstore sales surged +29.5% in 2016.</h2>
+          <p class="chapter-summary">
+            DAX time-intelligence measures compare Current Year vs. Previous Year sales, while category breakdowns expose
+            that Technology drives profit while Furniture lags on margin.
+          </p>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <figure class="figure-frame">
+          <div class="figure-head">
+            <h3 class="figure-title">Fig 3. Year-over-Year Sales &amp; Growth % (Q2 / Q4)</h3>
+            <div class="figure-actions">
+              <button class="ctrl-btn is-active" type="button" data-growth-mode="yoy">YoY Growth (Q2)</button>
+              <button class="ctrl-btn" type="button" data-growth-mode="category">Category Yearly (Q4)</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="chartYoY" aria-label="Superstore Year-over-Year Sales and Category Chart"></canvas>
+          </div>
+          <figcaption class="figure-caption" id="captionGrowth">
+            Superstore grew from $484.2K (2014) to $733.2K (2017), recovering strongly after a -2.83% dip in 2015.
+          </figcaption>
+        </figure>
+
+        <aside class="insight-panel tabular">
+          <div>
+            <div class="kpi-label">Category 4-Year Profit (Q4)</div>
+            <div class="stat-row">
+              <span class="stat-name">Technology</span>
+              <span class="stat-num" id="statTechProfit">—</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Office Supplies</span>
+              <span class="stat-num" id="statOfficeProfit">—</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Furniture</span>
+              <span class="stat-num badge badge-risk" id="statFurnProfit">—</span>
+            </div>
+          </div>
+          <p class="figure-caption" style="margin-top:0; border-top:none; padding-top:0;">
+            Furniture generates 32.3% of revenue ($742K) but only 6.4% of total profit ($18.5K).
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: MARGIN LEAKS -->
+    <section id="margin" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">04 · Margin Leaks (Q8)</div>
+        <div>
+          <h2 class="chapter-title">Three sub-categories lose money despite strong sales volume.</h2>
+          <p class="chapter-summary">
+            Conditional formatting turns a 17-row table into an instant audit: Tables (-$17.7K), Bookcases (-$3.5K),
+            and Supplies (-$1.2K) flash red under high discounting.
+          </p>
+        </div>
+      </div>
+
+      <figure class="figure-frame">
+        <div class="figure-head">
+          <h3 class="figure-title">Fig 4. Sub-Category Conditional Formatting Audit (Q8)</h3>
+          <div class="figure-actions">
+            <button class="ctrl-btn is-active" type="button" data-sort="sales">Sort: Sales</button>
+            <button class="ctrl-btn" type="button" data-sort="profit">Sort: Profit</button>
+            <button class="ctrl-btn" type="button" data-sort="quantity">Sort: Qty</button>
+            <button class="ctrl-btn" type="button" data-sort="discount">Sort: Discount</button>
+          </div>
+        </div>
+        <div id="subcatTableWrap" class="table-scroll tabular"></div>
+        <figcaption class="figure-caption">
+          Tables average a 26.13% discount and lose -$17,725.48, making them the single largest profit drain in Superstore.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 5: GEOGRAPHY -->
+    <section id="geography" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">05 · Geography &amp; Drill-Through (Q5 &amp; Q7)</div>
+        <div>
+          <h2 class="chapter-title">The West region delivers 37.9% of all Superstore profit.</h2>
+          <p class="chapter-summary">
+            A Location hierarchy (Country → Region → State → City → Postal Code) and a Region Profit Donut
+            let presenters drill straight into West Region states with one click.
+          </p>
+        </div>
+      </div>
+
+      <figure class="figure-frame" style="margin-bottom: 1.5rem;">
+        <div class="figure-head">
+          <h3 class="figure-title">Location Hierarchy Explorer (Q5)</h3>
+          <span class="badge badge-accent">Country → Region → State → City → Postal Code</span>
+        </div>
+        <div class="hierarchy-crumbs" role="tablist" aria-label="Location hierarchy levels">
+          <button class="crumb-btn is-active" type="button" data-level="country">Country (1)</button>
+          <span class="crumb-sep">›</span>
+          <button class="crumb-btn" type="button" data-level="region">Region (4)</button>
+          <span class="crumb-sep">›</span>
+          <button class="crumb-btn" type="button" data-level="state">Top States (49)</button>
+          <span class="crumb-sep">›</span>
+          <button class="crumb-btn" type="button" data-level="city">Top Cities (531)</button>
+        </div>
+        <div id="hierarchyGrid" class="hierarchy-list tabular"></div>
+        <figcaption class="figure-caption">
+          Click any level above to preview how Power BI's Location hierarchy drills from 1 Country down to 4 Regions, 49 States, 531 Cities, and 631 Postal Codes.
+        </figcaption>
+      </figure>
+
+      <figure class="figure-frame">
+        <div class="figure-head">
+          <h3 class="figure-title">Fig 5. Region Profit Share &amp; West Drill-Through (Q7)</h3>
+          <span class="badge badge-ok">Click West Slice or Inspect</span>
+        </div>
+        <div class="drill-grid">
+          <div class="chart-canvas-wrap" style="height:300px;">
+            <canvas id="chartRegion" aria-label="Region Profit Donut Chart"></canvas>
+          </div>
+          <div id="westDrillPanel" class="drill-panel tabular">
+            <h4>West Region Drill-Through</h4>
+            <div id="westDrillContent">Loading West Region breakdown…</div>
+          </div>
+        </div>
+        <figcaption class="figure-caption">
+          California ($76.4K) and Washington ($33.4K) drive nearly all West Region profit, offsetting minor losses in Bookcases and Machines.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 6: TIME STORY -->
+    <section id="timelapse" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">06 · Finance Bookmarks (Q6 &amp; Q9)</div>
+        <div>
+          <h2 class="chapter-title">Quarter 4 drives 43.5% of Finance sales, while Enterprise loses money.</h2>
+          <p class="chapter-summary">
+            Power BI Bookmarks switch seamlessly between Year, Quarter, and Month views for Sales, COGS, and Profit—pairing executive cards with interactive slicers.
+          </p>
+        </div>
+      </div>
+
+      <figure class="figure-frame">
+        <div class="figure-head">
+          <h3 class="figure-title">Fig 6. Finance Sales, COGS &amp; Profit by Time (Q6 &amp; Q9)</h3>
+          <div class="bookmark-bar" role="group" aria-label="Time bookmark selector">
+            <button class="bookmark-btn" type="button" data-bm="year">Year</button>
+            <button class="bookmark-btn is-active" type="button" data-bm="quarter">Quarter</button>
+            <button class="bookmark-btn" type="button" data-bm="month">Month</button>
+          </div>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="chartFinance" aria-label="Finance Sales COGS and Profit Chart"></canvas>
+        </div>
+        <div class="finance-slicer-bar">
+          <div class="slicer-pills" role="group" aria-label="Finance dimension breakdown">
+            <button class="ctrl-btn is-active" type="button" data-fin-dim="segment">By Segment</button>
+            <button class="ctrl-btn" type="button" data-fin-dim="country">By Country</button>
+            <button class="ctrl-btn" type="button" data-fin-dim="product">By Product</button>
+          </div>
+          <a class="ext-link-btn" href="https://github.com/AzharuddinMalik/powerbi-conference-presentation" target="_blank" rel="noopener noreferrer">
+            Project Repo ↗
+          </a>
+        </div>
+        <div id="financeBreakdownGrid" class="hierarchy-list tabular" style="margin-top:0.85rem;"></div>
+        <figcaption class="figure-caption">
+          Across 700 Finance records ($118.7M sales), Government delivers $11.39M in profit while Enterprise posts -$614.5K.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CHAPTER 7: ACTION -->
+    <section id="action" class="chapter" data-aos="fade-up">
+      <div class="chapter-header">
+        <div class="chapter-tag">07 · Recommendations</div>
+        <div>
+          <h2 class="chapter-title">Three data-backed actions to protect profit margins.</h2>
+          <p class="chapter-summary">
+            Every finding in this presentation translates directly into a concrete business decision.
+          </p>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-cell">
+          <div class="kpi-label">Action 01 · Superstore</div>
+          <div class="kpi-value" style="font-size:1.3rem;">Cap Table Discounts</div>
+          <div class="kpi-sub">Tables average 26.1% discount and lose -$17.7K.</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Action 02 · Finance</div>
+          <div class="kpi-value" style="font-size:1.3rem;">Audit Enterprise COGS</div>
+          <div class="kpi-sub">COGS ($20.23M) exceeded Sales ($19.61M).</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Action 03 · Growth</div>
+          <div class="kpi-value" style="font-size:1.3rem;">Double Down on West &amp; Tech</div>
+          <div class="kpi-sub">West ($108.4K) and Technology ($145.5K) lead profit.</div>
+        </div>
+        <div class="kpi-cell">
+          <div class="kpi-label">Action 04 · Governance</div>
+          <div class="kpi-value" style="font-size:1.3rem;">Use Master Tables</div>
+          <div class="kpi-sub">Disable load on staging queries in Power Query.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <span>Prepared by Eram Khan · Built with verified Excel data &amp; visual-explainer principles (MIT)</span>
+      <span>Tip: Press ← / → or J / K to step chapters · Loop 3 Interactive Charts</span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/charts.js"></script>
+</body>
+</html>
